@@ -64,7 +64,7 @@ export default function MessageView({ onBack }: Props) {
                 Kalau inget-inget lagi tanggal 29 November tahun lalu, aku bener-bener nggak nyangka sapaan canggung kita waktu itu bakal bawa kita sejauh ini. Dari yang awalnya cuma ngobrol panjang pas malam-malam di bulan Desember, sampai akhirnya kita ngelewatin banyak banget momen seru bareng. 
               </p>
               <p>
-                Makasih ya udah hadir. Makasih udah jadi <i>support system</i> aku di tengah pusingnya nugas dan skripsi belakangan ini. Kamu bikin duniaku jauh lebih berwarna, dan ngeliat kamu senyum itu bener-bener hal yang selalu pengen aku pastiin ada setiap harinya.
+                Makasih ya udah hadir. Makasih udah jadi <i>support system</i> aku di tengah pusingnya nugas dan uas belakangan ini. Kamu bikin duniaku jauh lebih berwarna, dan ngeliat kamu senyum itu bener-bener hal yang selalu pengen aku pastiin ada setiap harinya.
               </p>
               <p>
                 Di umur kamu yang baru ini, semoga semua hal baik selalu ngikutin kamu. Semoga apa pun yang lagi kamu usahain bisa pelan-pelan terwujud ya. Selamat bertambah umur, cantiknya aku.

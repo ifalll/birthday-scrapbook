@@ -1,0 +1,40 @@
+/* 1. Google Fonts wajib berada di baris pertama */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500&display=swap');
+
+/* 2. Tailwind dipanggil setelahnya */
+@import "tailwindcss";
+
+@theme {
+  --color-burgundy-900: #2A0815;
+  --color-burgundy-800: #4A0E2E;
+  --color-crimson: #8D152F;
+  --color-rose-gold: #B76E79;
+  --color-rose-light: #FFF0F0;
+  
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: #2A0815;
+  font-family: var(--font-sans);
+  /* Mencegah highlight biru saat elemen diklik di mobile */
+  -webkit-tap-highlight-color: transparent; 
+}
+
+/* Custom Scrollbar untuk area teks agar pro */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(183, 110, 121, 0.3);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(183, 110, 121, 0.6);
+}
